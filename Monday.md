@@ -1,10 +1,11 @@
 Monday is the first night of the game and is obviously the easiest having no threats to let the player adjust to the mechanics<br>
 on beating you get your first badge and get to move on to <b>[🛈](https://github.com/ReRand/RENTED/wiki/Tuesday) Tuesday</b> 
 
-<img height=200 src="https://raw.githubusercontent.com/ReRand/RENTED-assets/refs/heads/main/badges/monday.png">
-<br><br>
+<div align="right" text-align="right">
 
----
+<img src="https://raw.githubusercontent.com/ReRand/RENTED-assets/refs/heads/main/badges/monday.png">
+
+</div>
 
 <table>
 
