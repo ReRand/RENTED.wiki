@@ -1,8 +1,9 @@
 <table> <tr> <td>
 
-Monday is the first night of the game and is obviously the easiest having no threats to let the player adjust to the mechanics<br>
-on beating you get your first badge and get to move on to <b>[🛈](https://github.com/ReRand/RENTED/wiki/Tuesday) Tuesday</b> 
+- Monday is the first night of the game and is obviously the easiest having no threats to let the player adjust to the mechanics<br>
+- on beating you get your first badge and get to move on to <b>[🛈](https://github.com/ReRand/RENTED/wiki/Tuesday) Tuesday</b> 
 
+<br>
 
 <table>
 
