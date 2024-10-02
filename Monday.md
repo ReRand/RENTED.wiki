@@ -15,7 +15,7 @@ on beating you get your first badge and get to move on to <b>[🛈](https://gith
 
 <table>
 
-<tr><td> <h3>Items</h3> </td><td> <h3>Condition</h3> </td></tr>
+<tr><td> <h3>Items</h3> </td><td> <h3>Conditions</h3> </td></tr>
 <tr><td>
 
 <b>[🛈](https://github.com/ReRand/RENTED/wiki/Flashlight) Flashlight</b> 
