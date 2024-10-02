@@ -4,6 +4,8 @@ on beating you get your first badge and get to move on to <b>[🛈](https://gith
 <img height=200 src="https://raw.githubusercontent.com/ReRand/RENTED-assets/refs/heads/main/badges/monday.png">
 <br><br>
 
+---
+
 <table>
 
 <tr><td> <h3>Enemies</h3> </td><td> <h3>Sloppy-Rated Difficulty</h3> </td></tr>
