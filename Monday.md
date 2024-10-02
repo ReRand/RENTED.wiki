@@ -3,7 +3,7 @@ Monday is the first night of the game and is obviously the easiest having no thr
 <table>
 
 <tr><td> <h3>Enemies</h3> </td><td> <h3>Sloppy-Rated Difficulty</h3> </td></tr>
-<tr><td> <h4> None </h4> </td><td> <h4> D </h4> </td></tr>
+<tr><td> <h4> None </h4> </td><td> <h1> D </h1> </td></tr>
 
 </table>
 
