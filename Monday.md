@@ -3,18 +3,22 @@ on beating you get your first badge and get to move on to <b>[🛈](https://gith
 
 <div align="right" text-align="center">
 <table><tr><td>
+<div align="center" text-align="center">
 
-<img src="https://raw.githubusercontent.com/ReRand/RENTED-assets/refs/heads/main/badges/monday.png">
+
+<img src="https://raw.githubusercontent.com/ReRand/RENTED-assets/refs/heads/main/badges/monday.png" height=125>
 
 
+</div>
 </td></tr><tr><td>
 
 <div align="center" text-align="center">
 
+
 [*"Your First Day" badge icon*](https://github.com/ReRand/RENTED-assets/blob/e1b92a01a897732de80c646827a20d783992df24/badges/monday.png)
 
-</div>
 
+</div>
 </td></tr></table>
 </div>
 
